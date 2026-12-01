@@ -14,6 +14,24 @@
 
 ![Average facility-day staffing mix by role](graphs/Chart4.1.png)
 
+### Staffing hours by day of week
+
+The chart shows lower average reported hours on weekends. Use it to identify which days to investigate for coverage or open shifts.
+
+![Average reported staffing hours by day of week](graphs/Chart2.2.png)
+
+### Staffing hours and resident census
+
+The scatterplot shows how reported RN, LPN, and CNA hours vary with the number of residents present. Facilities of similar size provide a starting point for comparison.
+
+![Reported staffing hours and resident census by role](graphs/Chart3.png)
+
+### Employee and contractor staffing
+
+The notebook compares mean employee and contractor hours in two-week periods. The original chart title says “total,” while the code takes the mean within each period.
+
+![Average employee and contractor hours in two-week periods](graphs/Chart5.1.png)
+
 ## What I built
 
 I analyzed daily staffing and resident-census records in Python using pandas, Matplotlib, and Seaborn. I compared the staffing mix, day-of-week patterns, employee and contractor hours, and provider ownership. I packaged the analysis as a sales strategy case study with charts and a written report.
