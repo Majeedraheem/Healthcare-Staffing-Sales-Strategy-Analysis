@@ -32,9 +32,13 @@ The notebook compares mean employee and contractor hours in two-week periods. Th
 
 ![Average employee and contractor hours in two-week periods](graphs/Chart5.1.png)
 
-## What I built
+## How I checked the findings
 
-I analyzed daily staffing and resident-census records in Python using pandas, Matplotlib, and Seaborn. I compared the staffing mix, day-of-week patterns, employee and contractor hours, and provider ownership. I packaged the analysis as a sales strategy case study with charts and a written report.
+I checked the charts against the pandas aggregations in the notebook. The role-mix cell calculates the share of eight role totals per facility-day, then averages those percentages. The weekday cell takes a mean across melted staffing-hour rows, including totals and their employee and contractor components. The weekend pattern applies to that plotted measure. Recalculate a facility-day total before quoting weekend coverage or comparing facilities. The contractor comparison uses a two-week mean. The source CSVs and intermediate extract are needed for an independent rerun.
+
+## What action this supports
+
+Start discovery with CNA recruiting and ask facilities about weekend open shifts, fill rates, and contractor usage. Compare similar facilities using role-specific hours per resident-day, and qualify accounts using confirmed coverage needs.
 
 ## What to validate before targeting accounts
 
